@@ -210,6 +210,12 @@ A community-driven discussion space where travelers can ask questions, share kno
 <p align="center">
  <img src="https://github.com/user-attachments/assets/ce81f024-8399-407d-aace-846437a69dd9" width="48%" />
 <img src="https://github.com/user-attachments/assets/3dea8b22-979e-41f5-865d-fa6cbd4736d5" width="48%" />
+<!-- <img src="https://github.com/user-attachments/assets/023afea7-9a09-4d8c-8806-047f717be315"width="48%" /> -->
+<img  src="https://github.com/user-attachments/assets/1d103f91-13f6-41f3-9845-a3ac68131d55" width="48%"/>
+<img  src="https://github.com/user-attachments/assets/7cfaba13-242e-46a7-872e-2ebef24b8d1b"width="48%" />
+<img  src="https://github.com/user-attachments/assets/549b9f36-5b66-45f4-862f-936bb8ed5f1e"width="48%" />
+
+ 
 <img  src="https://github.com/user-attachments/assets/b4c2852a-6b9a-4d45-9bac-25ecb4835dd4" width="48%" /
 
 </p>
@@ -259,42 +265,6 @@ A community-driven discussion space where travelers can ask questions, share kno
 
 ---
 
-# 🏗️ Architecture
-
-WanderLoft follows an **MVC-inspired architecture** to keep application logic organized and maintainable.
-
-```text
-                    ┌─────────────────────┐
-                    │       Browser       │
-                    │   EJS + Bootstrap   │
-                    └──────────┬──────────┘
-                               │
-                               ▼
-                    ┌─────────────────────┐
-                    │     Express.js      │
-                    │       Routes        │
-                    └──────────┬──────────┘
-                               │
-                ┌──────────────┼──────────────┐
-                ▼              ▼              ▼
-        ┌─────────────┐ ┌─────────────┐ ┌─────────────┐
-        │ Controllers │ │ Middleware  │ │ Passport.js │
-        └──────┬──────┘ └─────────────┘ └─────────────┘
-               │
-               ▼
-        ┌─────────────┐
-        │   Models    │
-        │  Mongoose   │
-        └──────┬──────┘
-               │
-               ▼
-        ┌─────────────┐
-        │ MongoDB     │
-        │   Atlas     │
-        └─────────────┘
-```
-
----
 
 # 📁 Project Structure
 
