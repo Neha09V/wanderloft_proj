@@ -145,6 +145,19 @@ Explore destinations through categories such as:
 * ❄️ Arctic destinations
 * 🆕 New & Trending stays
 
+
+### 📝 Wander Blogs
+
+A dedicated blogging section where travelers can create, publish, and explore travel-related content:
+
+* ✍️ Write and publish travel blogs
+* 📖 Share detailed travel guides and itineraries
+* 🌍 Explore destination guides and travel experiences
+* 📸 Share travel photographs and memorable stories
+* ✏️ Edit and delete your own blog posts
+* 📱 Responsive, reader-friendly blogging experience
+
+
 ---
 
 
@@ -162,16 +175,7 @@ A community-driven discussion space where travelers can ask questions, share kno
 * 🌍 Connect with fellow travelers through meaningful conversations
 * 📱 Clean, responsive thread-based discussion experience
 
-📝 Wander Blogs
-A dedicated blogging page where travelers can create, publish, and explore detailed travel articles:
-- ✍️ Write and publish travel blogs
-- 📖 Share detailed travel guides and itineraries
-- 🌍 Explore destination guides and travel experiences
-- 🏕️ Share travel tips, recommendations, and local insights
-- ✏️ Edit and delete your own blog posts
-- 📱 Responsive, reader-friendly blogging experience
 
----
 # 🎨 Application Preview
 
 
