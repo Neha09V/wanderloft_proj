@@ -1,4 +1,10 @@
- # 🏡 WanderLoft
+<h1 align="center">
+  🏡 WanderLoft
+</h1>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=800&size=28&pause=1000&color=168B91&center=true&vCenter=true&width=500&lines=Discover+New+Destinations;Explore+Beautiful+Places;Share+Your+Travel+Stories" />
+</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Node.js-Backend-339933?style=for-the-badge&logo=node.js&logoColor=white" />
@@ -156,6 +162,14 @@ A community-driven discussion space where travelers can ask questions, share kno
 * 🌍 Connect with fellow travelers through meaningful conversations
 * 📱 Clean, responsive thread-based discussion experience
 
+📝 Wander Blogs
+A dedicated blogging page where travelers can create, publish, and explore detailed travel articles:
+- ✍️ Write and publish travel blogs
+- 📖 Share detailed travel guides and itineraries
+- 🌍 Explore destination guides and travel experiences
+- 🏕️ Share travel tips, recommendations, and local insights
+- ✏️ Edit and delete your own blog posts
+- 📱 Responsive, reader-friendly blogging experience
 
 ---
 # 🎨 Application Preview
@@ -216,7 +230,7 @@ A community-driven discussion space where travelers can ask questions, share kno
 <img  src="https://github.com/user-attachments/assets/549b9f36-5b66-45f4-862f-936bb8ed5f1e"width="48%" />
 
  
-<img  src="https://github.com/user-attachments/assets/b4c2852a-6b9a-4d45-9bac-25ecb4835dd4" width="48%" /
+<img  src="https://github.com/user-attachments/assets/b4c2852a-6b9a-4d45-9bac-25ecb4835dd4" width="48%" />
 
 </p>
 
